@@ -9,7 +9,7 @@ import (
 	"context"
 	"fmt"
 
-	"github.com/containerd/containerd/runtime/v2/logging"
+	"github.com/containerd/containerd/v2/core/runtime/v2/logging"
 	dockerlogger "github.com/docker/docker/daemon/logger"
 	dockersplunk "github.com/docker/docker/daemon/logger/splunk"
 

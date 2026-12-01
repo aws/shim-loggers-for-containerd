@@ -11,7 +11,7 @@ import (
 	"os"
 	"path/filepath"
 
-	"github.com/containerd/containerd/runtime/v2/logging"
+	"github.com/containerd/containerd/v2/core/runtime/v2/logging"
 	dockerlogger "github.com/docker/docker/daemon/logger"
 	dockerjsonfilelog "github.com/docker/docker/daemon/logger/jsonfilelog"
 
