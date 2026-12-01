@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1791847270066,
+  "lastUpdate": 1796150851046,
   "repoUrl": "https://github.com/aws/shim-loggers-for-containerd",
   "entries": {
     "Benchmark for awslogs": [
@@ -4961,6 +4961,54 @@ window.BENCHMARK_DATA = {
           {
             "name": "BenchmarkFluentd - allocs/op",
             "value": 64313,
+            "unit": "allocs/op",
+            "extra": "1 times\n4 procs"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "willmyrs@amazon.com",
+            "name": "William Myers",
+            "username": "willmyrs"
+          },
+          "committer": {
+            "email": "willmyrs@amazon.com",
+            "name": "William Myers",
+            "username": "willmyrs"
+          },
+          "distinct": true,
+          "id": "b17fca205151f4addaa6f691bcb2dca4f8fbf802",
+          "message": "chore(deps): bump containerd/v2 and otel for CVEs\n\nBump github.com/containerd/containerd/v2 from v2.1.3 to v2.2.10 and\ngo.opentelemetry.io/otel{,/trace,/metric} from v1.44.0 to v1.47.0\nto fix CVE-2024-25621, CVE-2025-64329, CVE-2026-46680,\nCVE-2026-47262, CVE-2026-53488, CVE-2026-128085 and CVE-2026-128086.\n\ncontainerd v2.2.x requires runtime-spec v1.3.0, which the\ngithub.com/containerd/containerd v1 module does not build against,\nso move the remaining v1 imports to their v2 equivalents and drop\nthe v1 module. scripts/install-containerd now takes the daemon\nversion from the v2 module.",
+          "timestamp": "2026-12-01T10:40:28-08:00",
+          "tree_id": "0839825b0940964c68f6775b0cdff33b9460bfc4",
+          "url": "https://github.com/aws/shim-loggers-for-containerd/commit/b17fca205151f4addaa6f691bcb2dca4f8fbf802"
+        },
+        "date": 1796150850218,
+        "tool": "go",
+        "benches": [
+          {
+            "name": "BenchmarkFluentd",
+            "value": 11357047117,
+            "unit": "ns/op\t16503520 B/op\t   62735 allocs/op",
+            "extra": "1 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkFluentd - ns/op",
+            "value": 11357047117,
+            "unit": "ns/op",
+            "extra": "1 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkFluentd - B/op",
+            "value": 16503520,
+            "unit": "B/op",
+            "extra": "1 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkFluentd - allocs/op",
+            "value": 62735,
             "unit": "allocs/op",
             "extra": "1 times\n4 procs"
           }
