@@ -11,7 +11,7 @@ import (
 	"testing"
 
 	"github.com/aws/shim-loggers-for-containerd/e2e"
-	"github.com/containerd/containerd/cio"
+	"github.com/containerd/containerd/v2/pkg/cio"
 )
 
 var (

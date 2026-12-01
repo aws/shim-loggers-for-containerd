@@ -12,7 +12,7 @@ import (
 	"github.com/aws/shim-loggers-for-containerd/debug"
 	"github.com/aws/shim-loggers-for-containerd/logger"
 
-	"github.com/containerd/containerd/runtime/v2/logging"
+	"github.com/containerd/containerd/v2/core/runtime/v2/logging"
 	dockerlogger "github.com/docker/docker/daemon/logger"
 	dockerfluentd "github.com/docker/docker/daemon/logger/fluentd"
 )

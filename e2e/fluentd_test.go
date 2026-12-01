@@ -12,7 +12,7 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/containerd/containerd/cio"
+	"github.com/containerd/containerd/v2/pkg/cio"
 	"github.com/google/uuid"
 	ginkgo "github.com/onsi/ginkgo/v2"
 	"github.com/onsi/gomega"
